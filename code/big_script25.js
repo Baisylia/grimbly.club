@@ -8,6 +8,7 @@ const pageUpdates = {
     "spin-wheel.html": 0,
     "changelogs.html": 2,
     "collections-amy.html": 1,
+    "collections-bfdi.html": 1,
     "credits.html": 0,
     "links.html": 0
 };
