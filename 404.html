@@ -17,16 +17,23 @@
 
               
                 <h2 class="errortitle">
-                    This page doesn't exist! Go 
-                    <a onclick="navigate('home.html')"> 
+                    This page doesn't exist!
+                    <br> Go 
+                    <a href="https://www.grimbly.club" target="_blank">
                         Home
                     </a>
-                    or to
-                    <a onclick="navigate('projects.html')"> 
-                        Mods
-                    </a>
+                    and go to Projects if you're looking for mod sources~
                 </h2>
 
+                <!-- Home -->
+                 <button class="button-regular button-center button-style" onmousedown="soundPress()" onclick="navigate('home.html', false)">
+                    Home
+                </button> 
+
+                <!-- Mods -->
+                 <button class="button-regular button-center button-style" onmousedown="soundPress()" onclick="navigate('projects.html', false)">
+                    Mods
+                </button> 
 
         </div>
     </body>
