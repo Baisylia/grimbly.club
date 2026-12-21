@@ -168,39 +168,3 @@ html, body {
   color: white;
   text-align: center;
 }
-
-
-/* Button Styles */
-.button-regular{
-  height: 10vw;
-  aspect-ratio: 211 / 80;
-  background: url("../images/button.png") center/contain no-repeat;
-}
-.button-center {
-  display: flex;
-  justify-content: center;
-}
-.button-style {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 2.2vw;
-  white-space: nowrap;
-  
-  background-color: rgba(255, 255, 255, 0);
-  border: none;
-  border-radius: 2vw;
-  transition: 0s;
-  overflow: visible;
-  font-weight: bold;
-  color: rgb(0, 0, 0);
-  font-family: "Sekek", Arial, Helvetica, sans-serif;
-  padding-top: 1vw;
-}
-.button-style:hover {
-  filter: brightness(0.9);
-}
-.button-style:active {
-  filter: brightness(0.8);
-  transform: scale(0.95);
-}
