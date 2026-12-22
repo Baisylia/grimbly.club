@@ -161,16 +161,27 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 });
 
-function loadPageFromURL(page) {
-    if (!Object.keys(pageUpdates).includes(page)) return;
 
-    const frame = document.querySelector(".content-frame");
+// Load the page specified in the URL into the main iframe.
+function loadPageFromURL() {
+    const params = new URLSearchParams(window.location.search);
+    const page = params.get("page");
+    if (!page) return;
+
+    if (!Object.prototype.hasOwnProperty.call(pageUpdates, page)) {
+        return;
+    }
+
+    const frame = document.getElementById("contentFrame");
     if (!frame) return;
+    frame.src = new URL(page, document.baseURI).href;
 
-    frame.src = page;
     localStorage.setItem("currentPage", page);
     markPageSeen(page);
 }
+
+document.addEventListener("DOMContentLoaded", loadPageFromURL);
+
 
 // Back and Forward Buttons
 window.addEventListener("popstate", () => {
