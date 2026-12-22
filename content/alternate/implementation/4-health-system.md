@@ -1,0 +1,6 @@
+# Health System
+Upon joining a world, you start with ten health, which is equal to five hearts. This number can be increased up to forty via life crystals. Stamina works the exact same way, with stamina crystals for increasing it to forty. This serves to make the beginning of the game a lot scarier, without having to scale the difficulty of enemies as you progress. 
+Health and stamina crystals cannot be farmed, only being found naturally through gameplay. They also cannot be hoarded, as they are not items, but entities that last for a limited amount of time.
+
+
+This system also doubles as a way to make death punishing without being completely unfair, as when dying you lose half of your health and stamina, with ten being the minimum. I considered making you drop your lost health and stamina, but this would cause the same problem as inventory dropping where it would disincentivise you from exploring. This isn't the only punishment for dying however, as upon death you are also sent to the midst.

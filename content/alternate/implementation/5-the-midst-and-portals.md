@@ -1,0 +1,8 @@
+# The Midst and Portals
+When being sent to the midst upon death, you find yourself at a random coordinate, with only a few ways to get out. The dimension consists of open cave-like formations of the fabric of reality, which is fairly dark but easily breakable by hand. You can send yourself back to your world spawn by submerging yourself in conception betwixt, which is a white liquid that generates near the bottom of the dimension, or by destroying a liminorb, which is a floating mob made of betwixt. Neither of these are too easy to do, but they aren't impossible to achieve even without gear of any kind. You can also go to the midst without dying by using a midst shifter.
+
+
+Liminorbs are also the first simple method for dimension travelling, as using a frequency shifter on them changes their colour to that of one of the five dimensions, sending you to the corresponding dimension when destroyed instead of your world spawn. None of the dimensions are gated by each other like in vanilla, you just need to find a liminorb. When teleporting to a dimension via a liminorb, you end up in about the same coordinate as where you left from in the midst, meaning it will be a random location.
+
+
+Once you have entered a dimension, you are of course able to access its resources, including its dimension-limited gem that each dimension has. These include diamonds from the terra, potentia from the nether, ambrosium from the aether, prismarine from the genesis, and obscurum from the exodus. You can use a combination of any two gems to create portal frames that send you between those dimensions.

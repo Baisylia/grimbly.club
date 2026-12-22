@@ -10,7 +10,8 @@ const pageUpdates = {
     "collections-amy.html": 1,
     "collections-bfdi.html": 1,
     "credits.html": 0,
-    "links.html": 0
+    "links.html": 0,
+    "mods-alternate-timeline.html": 0
 };
 
 document.addEventListener("DOMContentLoaded", ()=>{
@@ -142,11 +143,50 @@ document.addEventListener("DOMContentLoaded", () => {
 // Load a Page
 function loadPage(page){
     const frame = document.querySelector(".content-frame");
+    if (!frame) return;
     frame.src = page;
-    localStorage.setItem("currentPage", page);
+    // Update the URL
+    const url = new URL(window.location.href);
+    url.searchParams.set("page", page);
+    history.pushState({ page: page }, "", url);
 
+    localStorage.setItem("currentPage", page);
     markPageSeen(page);
 }
+
+// Load Page from URL
+document.addEventListener("DOMContentLoaded", () => {
+    const params = new URLSearchParams(window.location.search);
+    const page = params.get("page");
+
+    if (page) {
+        loadPageFromURL(page);
+    }
+});
+
+function loadPageFromURL(page) {
+    const allowedPages = Object.keys(pageUpdates);
+    if (!allowedPages.includes(page)) return;
+
+    const frame = document.querySelector(".content-frame");
+    if (!frame) return;
+
+    frame.src = page;
+    localStorage.setItem("currentPage", page);
+    markPageSeen(page);
+}
+
+// Back and Forward Buttons
+window.addEventListener("popstate", () => {
+    const params = new URLSearchParams(window.location.search);
+    const page = params.get("page");
+
+    if (page) {
+        loadPageFromURL(page);
+    } else {
+        loadPageFromURL("start.html");
+    }
+});
 
 // Button Sound
 function soundPress() {

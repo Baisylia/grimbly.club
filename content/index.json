@@ -89,5 +89,24 @@
             "null-end-void",
             "alternate-timeline"
         ]
+    },
+
+    "alternate": {
+        "main": [
+            "1-introduction",
+            "2-description",
+            "3-minecraft-to-me",
+            "4-levels-of-mechanics",
+            "5-survival-mechanics",
+            "6-exploration",
+            "7-structures"
+        ],
+        "implementation": [
+            "1-implementation",
+            "2-the-worlds",
+            "3-stamina-and-food",
+            "4-health-system",
+            "5-the-midst-and-portals"
+        ]
     }
 }
