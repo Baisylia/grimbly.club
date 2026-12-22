@@ -144,12 +144,8 @@ document.addEventListener("DOMContentLoaded", () => {
 function loadPage(page){
     const frame = document.querySelector(".content-frame");
     if (!frame) return;
-    frame.src = page;
 
-    // Update URL
-    const url = new URL(window.location.pathname, window.location.origin);
-    url.searchParams.set("page", page);
-    history.pushState({ page: page }, "", url);
+    frame.src = page;
 
     localStorage.setItem("currentPage", page);
     markPageSeen(page);
