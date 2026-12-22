@@ -7,5 +7,6 @@ There was once a version for 1.18.2, but it was reworked so much for 1.19.2 that
 [CurseForge Page](https://www.curseforge.com/minecraft/mc-mods/modest-mining) &
 [Modrinth Page](https://modrinth.com/mod/modest-mining)
 
-Githubs: [1.20.1](https://github.com/cassiancc/Modest-Mining-1.19/tree/1.20),
+Githubs: 
+[1.20.1](https://github.com/cassiancc/Modest-Mining-1.19/tree/1.20),
 [1.19.2](https://github.com/Baisylia/Modest-Mining-1.19)

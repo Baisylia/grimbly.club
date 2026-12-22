@@ -8,7 +8,8 @@ There is a separate Fabric port for other versions but it is rather unstable and
 [CurseForge Page](https://www.curseforge.com/minecraft/mc-mods/cultural-delights) &
 [Modrinth Page](https://modrinth.com/mod/cultural-delights)
 
-Githubs: [1.21.1](https://github.com/Baisylia/Cultural-Delights-1.21),
+Githubs: 
+[1.21.1](https://github.com/Baisylia/Cultural-Delights-1.21),
 [1.20.1](https://github.com/Baisylia/Cultural-Delights-1.20.1),
 [1.19.2](https://github.com/Baisylia/Cultural-Delights-1.19.2),
 [1.18.2](https://github.com/Baisylia/Cultural-Delights-1.18.2),
