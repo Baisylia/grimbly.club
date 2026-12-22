@@ -145,8 +145,9 @@ function loadPage(page){
     const frame = document.querySelector(".content-frame");
     if (!frame) return;
     frame.src = page;
-    // Update the URL
-    const url = new URL(window.location.href);
+
+    // Update URL
+    const url = new URL(window.location.pathname, window.location.origin);
     url.searchParams.set("page", page);
     history.pushState({ page: page }, "", url);
 
@@ -165,8 +166,7 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 function loadPageFromURL(page) {
-    const allowedPages = Object.keys(pageUpdates);
-    if (!allowedPages.includes(page)) return;
+    if (!Object.keys(pageUpdates).includes(page)) return;
 
     const frame = document.querySelector(".content-frame");
     if (!frame) return;
