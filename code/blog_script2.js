@@ -42,10 +42,12 @@ function renderPost(markdown, container){
     container.appendChild(wrapper);
 }
 
-// Start with Main
-window.onload = ()=>{
+// Start with Requested Category
+window.onload = () => {
     const container = document.getElementById("contentContainer");
-    if(container){
-        loadContent(contentType, "main");
+    if (container) {
+        const params = new URLSearchParams(window.location.search);
+        const category = params.get("section") || "main";
+        loadContent(contentType, category);
     }
 };

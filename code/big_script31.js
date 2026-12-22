@@ -154,7 +154,7 @@ function loadPage(page){
 document.addEventListener("DOMContentLoaded", () => {
     const params = new URLSearchParams(window.location.search);
     const page = params.get("page");
-
+    const section = params.get("section");
     if (!page) return;
 
     // Only Allow Pages in pageUpdates
@@ -163,7 +163,12 @@ document.addEventListener("DOMContentLoaded", () => {
         return;
     }
 
-    loadPage(page);
+    // Add Blog Section
+    const frameURL = section
+        ? `${page}?section=${encodeURIComponent(section)}`
+        : page;
+
+    loadPage(frameURL);
 });
 
 // Button Sound
