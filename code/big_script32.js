@@ -10,7 +10,8 @@ const pageUpdates = {
     "collections-amy.html": 1,
     "collections-bfdi.html": 1,
     "credits.html": 0,
-    "links.html": 0
+    "links.html": 0,
+    "mods-alternate-timeline.html": 1
 };
 
 document.addEventListener("DOMContentLoaded", ()=>{
